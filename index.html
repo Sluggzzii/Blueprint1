@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: brand name and description -->
+  <title>Example Brand</title>
+  <meta name="description" content="Demo website for a fictional clothing brand.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="#top">Example Brand</a> <!-- EDIT: brand name -->
+    <button class="menu-btn" aria-expanded="false">Menu</button>
+    <nav class="links">
+      <a href="#collection">Collection</a>
+      <a href="#story">Our story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Collection 01</p>
+      <h1>Example<br>slogan</h1> <!-- EDIT: slogan -->
+      <a class="btn" href="#collection">View the collection</a>
+    </section>
+
+    <section id="collection">
+      <h2>The collection</h2>
+      <div class="filters" id="filters"></div>
+      <!-- EDIT: copy a figure to add a piece.
+           data-type = category. For a photo, replace the <div class="pic"> with:
+           <img class="pic" src="images/yourphoto.jpg" alt="Describe the piece"> -->
+      <div class="gallery" id="gallery">
+        <figure class="piece" data-type="Tops">
+          <div class="pic" style="--c:#c9a58a" role="img" aria-label="Placeholder"></div>
+          <figcaption><strong>Example clothing item</strong><span>Description of the item</span></figcaption>
+        </figure>
+        <figure class="piece" data-type="Bottoms">
+          <div class="pic" style="--c:#3f4a3c" role="img" aria-label="Placeholder"></div>
+          <figcaption><strong>Example clothing item</strong><span>Description of the item</span></figcaption>
+        </figure>
+        <figure class="piece" data-type="Dresses">
+          <div class="pic" style="--c:#a4492f" role="img" aria-label="Placeholder"></div>
+          <figcaption><strong>Example clothing item</strong><span>Description of the item</span></figcaption>
+        </figure>
+        <figure class="piece" data-type="Tops">
+          <div class="pic" style="--c:#1f2a44" role="img" aria-label="Placeholder"></div>
+          <figcaption><strong>Example clothing item</strong><span>Description of the item</span></figcaption>
+        </figure>
+        <figure class="piece" data-type="Dresses">
+          <div class="pic" style="--c:#e0d3b8" role="img" aria-label="Placeholder"></div>
+          <figcaption><strong>Example clothing item</strong><span>Description of the item</span></figcaption>
+        </figure>
+        <figure class="piece" data-type="Bottoms">
+          <div class="pic" style="--c:#6d5a4b" role="img" aria-label="Placeholder"></div>
+          <figcaption><strong>Example clothing item</strong><span>Description of the item</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="story" class="split">
+      <div>
+        <h2>Our story</h2>
+        <p>Where brand description goes.</p>
+      </div>
+      <div class="values">
+        <p><strong>Made with care</strong>Short line about quality.</p>
+        <p><strong>Local craft</strong>Short line about where it's made.</p>
+        <p><strong>Built to last</strong>Short line about fabrics.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Get in touch</h2>
+      <p>Questions or want to see the pieces in person? Reach out or visit.</p>
+      <!-- EDIT: replace each # with the real link -->
+      <ul class="contact">
+        <li><strong>Instagram</strong><a href="#">@yourbrand</a></li>
+        <li><strong>Email</strong><a href="mailto:hello@example.com">hello@example.com</a></li>
+        <li><strong>Studio</strong>Your street, your town</li>
+        <li><strong>Hours</strong>Mon to Sat, 9am to 6pm</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year"></span> Example Brand</footer>
+  <script src="script.js"></script>
+</body>
+</html>
